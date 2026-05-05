@@ -1,6 +1,6 @@
 # Mental Health Classification using BERT and XAI
 
-**[GitHub Repository Link](<Insert Your GitHub Link Here>)**
+**[GitHub Repository Link](<https://github.com/yashgupta110/mental-health-major-project>)**
 
 This project implements a comprehensive machine learning pipeline for classifying mental health conditions (Stress, Depression, Bipolar, Personality, Anxiety) using a fine-tuned BERT model, compared against traditional machine learning models (Random Forest). It also incorporates Explainable AI (XAI) techniques to provide transparency and interpretability to the model's predictions.
 
